@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+private_review_export*/
+data/alignment.csv
+data/performance.csv
+data/representation_metrics.csv
+data/representation_geometry.csv
+private_representation_review*/
+
+private_geometry_review_v3*/
